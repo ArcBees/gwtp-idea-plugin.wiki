@@ -1,7 +1,7 @@
 #GWT-Platform IdEA Plugin
 The GWTP IDEA plugin provides tools for GWT-Platform framework in IntelliJ IDEA. 
 
-##GWTP Videos
+##GWTP Video Playlist
 * <a href="http://www.youtube.com/playlist?list=PLBbgqtDgdc_S7oYFdNLGoe0Q82hyUzmLF" target="_blank">GWTP Eclipse and IDEA Videos Playlist</a>
 
 ##Project Creation
